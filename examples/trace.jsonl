@@ -1,0 +1,4 @@
+{"id":"req-1","model":"deepseek-r1","finish_reason":"length","reasoning_tokens":6144,"output_tokens":0,"reasoning_text":"Wait, let me check step 1. Wait, actually, let me double-check the edge case. Hold on, alternatively maybe I should reconsider.","output_text":""}
+{"id":"req-2","model":"deepseek-r1","finish_reason":"stop","reasoning_tokens":2400,"output_tokens":24,"reasoning_text":"Thinking carefully about sentiment.","output_text":"<think>checking</think> Positive."}
+{"id":"req-3","model":"o3-mini","finish_reason":"stop","reasoning_tokens":320,"output_tokens":160,"reasoning_text":"Check null safety and return cleanly.","output_text":"Add a nil check before dereferencing the pointer."}
+{"id":"req-4","model":"o3-mini","finish_reason":"stop","reasoning_tokens":280,"output_tokens":150,"reasoning_text":"Compare B-tree vs hash index.","output_text":"Use a B-tree index for range queries."}
